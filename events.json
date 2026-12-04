@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-04T02:10:46-05:00",
+  "generated": "2026-12-04T03:10:46-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,45 +29,8 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 7,
+  "count": 6,
   "events": [
-    {
-      "id": "wpfw-20261129-5268",
-      "title": "The Long Hope: Screening",
-      "organization": "Sankofa Video Books & Cafe",
-      "short_description": "On Thursday, December 3 from 6:30-9pm Sankofa Video Books & Cafe will be having a screening of \"The Long Hope\" , an examination of the slave-era origins of US legal theory and policy toward Native Peoples.",
-      "full_description": "On Thursday, December 3 from 6:30-9pm Sankofa Video Books & Cafe will be having a screening of \"The Long Hope\" an examination of the slave-era origins of US legal theory and policy toward Native Peoples and the struggle of Seneca and Mohawk Nations to retain their sovereignty in the face of continued aggression by federal and state governments. It will be followed by a discussion with WPFW's own Resistance radio program producer John Kane & Howard University Professor Dr. Greg Carr. All donations benefit WPFW.",
-      "start_datetime": "2026-12-03T18:30:00-05:00",
-      "end_datetime": "2026-12-03T21:00:00-05:00",
-      "all_day": false,
-      "venue_name": "Sankofa Video Books & Cafe",
-      "street_address": "2714 Georgia Ave NW",
-      "city": "Washington",
-      "state": "DC",
-      "zip": "",
-      "online_url": "https://www.sankofa.com/events/documentary-film-screening-the-long-hope",
-      "cost_type": "free",
-      "cost_amount": "",
-      "ticket_url": "",
-      "category": "Racial Justice",
-      "tags": [
-        "Racial Justice",
-        "Youth & Education",
-        "Arts & Culture"
-      ],
-      "dcf_grantee": false,
-      "station_event": false,
-      "image_url": "",
-      "accessibility_notes": "",
-      "access_features": [],
-      "attendance_mode": "in_person",
-      "public_contact": "",
-      "series_id": "wpfw-20261129-5268",
-      "date_tbc": false,
-      "attendance_label": "in person",
-      "is_repeat": false,
-      "slug": "the-long-hope-screening"
-    },
     {
       "id": "wpfw-20261129-632F",
       "title": "Diagnosing Healthcare Screening",
@@ -288,6 +251,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-04T07:10:47.129Z",
+  "published_at": "2026-12-04T08:10:46.687Z",
   "source": "github"
 }
