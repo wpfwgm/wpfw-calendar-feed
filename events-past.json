@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-04T13:49:51-05:00",
+  "generated": "2026-12-04T14:10:41-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,44 +29,8 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 43,
+  "count": 42,
   "events": [
-    {
-      "id": "wpfw-20261129-30CA",
-      "title": "Discussion and Collaborative Conversation",
-      "organization": "DC Out-of-School Time Coalition, Under 3 DC,  & the Youth Economic Justice Coalition",
-      "short_description": "On Thursday, December 3 from 6:30-8pm the DC Action will be bringing together the DC Out-of-School Time Coalition, Under 3 DC, and the Youth Economic Justice Coalition to lead a bold conversation with the mayor-elect and elected leaders from across the District.",
-      "full_description": "On Thursday, December 3 from 6:30-8pm the DC Action will be bringing together the DC Out-of-School Time Coalition, Under 3 DC, and the Youth Economic Justice Coalition to lead a bold conversation with the mayor-elect and elected leaders from across the District. This is a critical moment for the District, with a new mayor for the first time in a dozen years, major turnover on the council, and continued uncertainty about the economy.",
-      "start_datetime": "2026-12-03T18:30:00-05:00",
-      "end_datetime": "2026-12-03T20:00:00-05:00",
-      "all_day": false,
-      "venue_name": "The Festival Center",
-      "street_address": "1640 Columbia Rd. NW",
-      "city": "Washington",
-      "state": "DC",
-      "zip": "20009",
-      "online_url": "https://www.mobilize.us/dcaction/event/1057070/",
-      "cost_type": "free",
-      "cost_amount": "",
-      "ticket_url": "",
-      "category": "Racial Justice",
-      "tags": [
-        "Racial Justice",
-        "Youth & Education"
-      ],
-      "dcf_grantee": false,
-      "station_event": false,
-      "image_url": "",
-      "accessibility_notes": "",
-      "access_features": [],
-      "attendance_mode": "in_person",
-      "public_contact": "",
-      "series_id": "wpfw-20261129-30CA",
-      "date_tbc": false,
-      "attendance_label": "in person",
-      "is_repeat": false,
-      "slug": "discussion-and-collaborative-conversation"
-    },
     {
       "id": "wpfw-20261129-5268",
       "title": "The Long Hope: Screening",
@@ -1631,6 +1595,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-04T18:49:52.102Z",
+  "published_at": "2026-12-04T19:10:41.607Z",
   "source": "github"
 }
