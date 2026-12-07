@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-07T18:26:40-05:00",
+  "generated": "2026-12-07T18:27:25-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 7,
+  "count": 8,
   "events": [
     {
       "id": "wpfw-20261129-632F",
@@ -108,6 +108,46 @@
       "attendance_label": "in person",
       "is_repeat": false,
       "slug": "sun-market"
+    },
+    {
+      "id": "wpfw-20261204-0D59",
+      "title": "\"Understanding Imperialism: Power, Exploitation, and Resistance\"",
+      "organization": "Plymouth Congregational church",
+      "short_description": "Join a public political education session on imperialism open to all community members to learn about  the legacy of domineering against . This is the second of three series, the first on capitalism and next on Zionism.",
+      "full_description": "\"Imperialism: Power, Exploitation, and Resistance\" is a public political education event for the whole community, and will include::    Historical overview of imperialism and colonialism.    Examination of its legacy in modern geopolitics and global inequality.   Overcoming historical and current Western Christian Complicity in Imperialism and Exploitation —- rejecting the Doctrine of Discovery  Exploration of Christian calls for justice, liberation, and solidarity with the oppressed.",
+      "start_datetime": "2026-12-12T14:00:00-05:00",
+      "end_datetime": "2026-12-12T17:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Plymouth Congregational church",
+      "street_address": "5301 North Capitol St NE",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "20002",
+      "online_url": "",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Racial Justice",
+      "tags": [
+        "Racial Justice"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [
+        "Wheelchair accessible",
+        "Food provided",
+        "Close to Metro",
+        "Free parking"
+      ],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261204-0D59",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "understanding-imperialism-power-exploitation-and-resistance"
     },
     {
       "id": "wpfw-20261127-39CA",
@@ -298,6 +338,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-07T23:26:40.632Z",
+  "published_at": "2026-12-07T23:27:25.604Z",
   "source": "github"
 }
