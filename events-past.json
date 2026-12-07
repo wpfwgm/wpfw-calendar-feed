@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-04T14:10:41-05:00",
+  "generated": "2026-12-07T00:10:48-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,44 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 42,
+  "count": 43,
   "events": [
+    {
+      "id": "wpfw-20261129-2BF1",
+      "title": "Non Violent Communication:  Interactive Workshop",
+      "organization": "Sankofa Video Books & Cafe",
+      "short_description": "On Sunday December 6 from 1:30-6 PM the Capital Non Violent Communication will be having an interactive workshop that will cover foundational ideas and practices of Nonviolent Communication.",
+      "full_description": "On Sunday December 6 from 1:30-6 PM the Capital Non Violent Communication will be having an interactive workshop that will cover foundational ideas and practices of Nonviolent Communication applied to social change contexts such as mission-driven organizations, activism or advocacy campaigns, movements, and coalitions. They will use methods such as group discussions, story telling, and role playing around familiar scenarios to increase integration of ideas and practices.",
+      "start_datetime": "2026-12-06T13:30:00-05:00",
+      "end_datetime": "2026-12-06T18:00:00-05:00",
+      "all_day": false,
+      "venue_name": "GWU's Funger Hall Room 208",
+      "street_address": "2201 G Street NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "https://www.eventbrite.com/e/nonviolent-communication-and-social-change-half-day-intensive-tickets-2002767275835?aff=ebdssbdestsearch&dsrp_sid=54a549cc-03b0-4954-97bf-463cbde3279b&dsrp_item_id=2002767275835",
+      "category": "Health & Healing",
+      "tags": [
+        "Health & Healing",
+        "Youth & Education"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261129-2BF1",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "non-violent-communication-interactive-workshop"
+    },
     {
       "id": "wpfw-20261129-5268",
       "title": "The Long Hope: Screening",
@@ -1595,6 +1631,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-04T19:10:41.607Z",
+  "published_at": "2026-12-07T05:10:48.502Z",
   "source": "github"
 }
