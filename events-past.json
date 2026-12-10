@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-07T00:10:48-05:00",
+  "generated": "2026-12-10T03:11:05-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,44 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 43,
+  "count": 44,
   "events": [
+    {
+      "id": "wpfw-20261207-A1E0",
+      "title": "Screening: The Prodigal Son",
+      "organization": "Sankofa Video Books & Cafe",
+      "short_description": "On Wednesday, December 9th Sankofa hosts a screening of The Prodigal Son (2009). Followed by a discussion with director Kurt Orderson of the Africa World Now Project.. Located at Sankofa Video Books & Cafe.",
+      "full_description": "",
+      "start_datetime": "2026-12-09T18:30:00-05:00",
+      "end_datetime": "2026-12-09T21:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Sankofa Video Books & Cafe",
+      "street_address": "2714 Georgia Ave NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "https://www.sankofa.com/events/film-screening-the-prodigal-son",
+      "cost_type": "ticketed",
+      "cost_amount": "10.6",
+      "ticket_url": "",
+      "category": "Youth & Education",
+      "tags": [
+        "Youth & Education",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261207-A1E0",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "screening-the-prodigal-son"
+    },
     {
       "id": "wpfw-20261129-2BF1",
       "title": "Non Violent Communication:  Interactive Workshop",
@@ -1631,6 +1667,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-07T05:10:48.502Z",
+  "published_at": "2026-12-10T08:11:07.901Z",
   "source": "github"
 }
