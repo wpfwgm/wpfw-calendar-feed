@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-10T03:11:05-05:00",
+  "generated": "2026-12-12T22:10:46-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,49 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 44,
+  "count": 45,
   "events": [
+    {
+      "id": "wpfw-20261201-7B83",
+      "title": "SUN MARKET",
+      "organization": "SIFU SUN",
+      "short_description": "Discover independent black and brown makers and creatives offering thoughtfully crafted goods, while enjoying an atmosphere designed for gathering, exploration, and joy.",
+      "full_description": "7 Curated vendors, bringing handcrafted food, clothing, art, herbal remedies, fragrances, and more!     Featured Vendors:  Urban Virtue Parfum SIFU SUN SERAPHIM FARE ADS Collective & the Hood Doctah Delkis Collections  ...and more!   Performances by:   Bomani Armah Bolt the Breaker The Hood Doctah   Street parking is available. The event runs from 11-4pm, and there will be a raffle! First 25 guests receive a small gift, RSVP is encouraged!",
+      "start_datetime": "2026-12-12T11:00:00-05:00",
+      "end_datetime": "2026-12-12T16:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Station 3510",
+      "street_address": "3510 Rhode Island Ave",
+      "city": "Mt. Rainier",
+      "state": "MD",
+      "zip": "20712",
+      "online_url": "https://partiful.com/e/yatsozFPwGz6B0w0iy6J",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Health & Healing",
+      "tags": [
+        "Health & Healing",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [
+        "Wheelchair accessible",
+        "Step-free entrance",
+        "Accessible restroom",
+        "Gender-neutral restroom"
+      ],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261201-7B83",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "sun-market"
+    },
     {
       "id": "wpfw-20261207-A1E0",
       "title": "Screening: The Prodigal Son",
@@ -1667,6 +1708,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-10T08:11:07.901Z",
+  "published_at": "2026-12-13T03:10:46.703Z",
   "source": "github"
 }
