@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-13T02:10:46-05:00",
+  "generated": "2026-12-14T04:11:46-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,45 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 47,
+  "count": 48,
   "events": [
+    {
+      "id": "wpfw-20261120-AA85",
+      "title": "WPFW U Street Jam",
+      "organization": "WPFW",
+      "short_description": "Celebrate the holiday season with us!\n\nMusic of the 60s, 70s, 80s, 90s & today provided by our very own WPFW Programmers: Jas Funk. DJ Lance Reynolds, Tony Carr, Donald Temple, and more!\n\n\nFood and beverages available for purchase • Cash bar\n\nTickets: \n\n$25 General Admission\n$40 Two Tickets for One\n$250 Table (Sits 8 people)\n$10 Students (with valid id)\n\nTickets will also be available for purchase at the door the day of the event - $30 each\n\nAll proceeds to benefit WPFW 89.3 FM. Come and support this LSB event and have the time of your life!",
+      "full_description": "Celebrate the holiday season with us!\n\nMusic of the 60s, 70s, 80s, 90s & today provided by our very own WPFW Programmers: Jas Funk. DJ Lance Reynolds, Tony Carr, Donald Temple, and more!\n\nFood and beverages available for purchase • Cash bar\n\nTickets: \n\n$25 General Admission\n$40 Two Tickets for One\n$250 Table (Sits 8 people)\n$10 Students (with valid id)\n\nTickets will also be available for purchase at the door the day of the event - $30 each\n\nAll proceeds to benefit WPFW 89.3 FM. Come and support this LSB event and have the time of your life!",
+      "start_datetime": "2026-12-13T18:00:00-05:00",
+      "end_datetime": "2026-12-13T22:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Prince Hall Masonic Temple",
+      "street_address": "1000 U Street Northwest",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "20001",
+      "online_url": "",
+      "cost_type": "ticketed",
+      "cost_amount": "25",
+      "ticket_url": "https://www.eventbrite.com/e/2004797387955?aff=oddtdtcreator",
+      "category": "Arts & Culture",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": true,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [
+        "Close to Metro"
+      ],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261120-AA85",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "wpfw-u-street-jam"
+    },
     {
       "id": "wpfw-20261127-39CA",
       "title": "Soulfood and Solidarity Social",
@@ -1790,6 +1827,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-13T07:10:46.812Z",
+  "published_at": "2026-12-14T09:11:47.280Z",
   "source": "github"
 }
