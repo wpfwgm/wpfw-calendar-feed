@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-14T04:11:46-05:00",
+  "generated": "2026-12-16T01:58:01-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,45 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 48,
+  "count": 49,
   "events": [
+    {
+      "id": "wpfw-20261214-9DC1",
+      "title": "Screening:  Reimagining Safety Film",
+      "organization": "Free DC Project",
+      "short_description": "On Tuesday December 15 from 5:15-7:45pm there will be a screening of the film Reimagining Safety, a 1-hour-23-minute documentary directed by Matthew Solomon in which ten experts examine the history and limits of policing and incarceration while proposing community-centered alternatives for public safety.",
+      "full_description": "",
+      "start_datetime": "2026-12-15T17:15:00-05:00",
+      "end_datetime": "2026-12-15T19:45:00-05:00",
+      "all_day": false,
+      "venue_name": "The Avalon Theatre",
+      "street_address": "5612 Connecticut Avenue NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "donation",
+      "cost_amount": "10",
+      "ticket_url": "https://freedcproject.org/event-list/reimagining-safety-film-screening",
+      "category": "Abolition & Policing",
+      "tags": [
+        "Abolition & Policing",
+        "Youth & Education",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261214-9DC1",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "screening-reimagining-safety-film"
+    },
     {
       "id": "wpfw-20261120-AA85",
       "title": "WPFW U Street Jam",
@@ -1827,6 +1864,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-14T09:11:47.280Z",
+  "published_at": "2026-12-16T06:58:03.322Z",
   "source": "github"
 }
