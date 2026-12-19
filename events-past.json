@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-16T17:42:55-05:00",
+  "generated": "2026-12-19T03:11:00-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,45 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 50,
+  "count": 51,
   "events": [
+    {
+      "id": "wpfw-20261214-9678",
+      "title": "The Legacy of Dr. El Senzengakulu Zulu: From the Cotton Fields to Civil Rights",
+      "organization": "Criminal Justice Coordinating Council",
+      "short_description": "On Friday, December 18 from 6:30-9pm Sankofa Video Books & Cafe will be having a screening of The Legacy of Dr. El Senzengakulu Zulu: From the Cotton Fields to Civil Rights; Pan-Afrikanism to Afrikan Nationalism & the Creation of the Black Independent School.",
+      "full_description": "",
+      "start_datetime": "2026-12-18T18:30:00-05:00",
+      "end_datetime": "2026-12-18T21:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Sankofa Video Books & Cafe",
+      "street_address": "2714 Georgia Avenue Nw,",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "ticketed",
+      "cost_amount": "42.4",
+      "ticket_url": "https://www.sankofa.com/events/film-screening-fundraiser-the-legacy-of-dr-el-senzengakulu-zulu",
+      "category": "Racial Justice",
+      "tags": [
+        "Racial Justice",
+        "Youth & Education",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261214-9678",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "the-legacy-of-dr-el-senzengakulu-zulu-from-the-cotton-fields-to-civil"
+    },
     {
       "id": "wpfw-20261214-EDC4",
       "title": "CJCC 25th Anniversary Celebration",
@@ -1899,6 +1936,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-16T22:42:55.683Z",
+  "published_at": "2026-12-19T08:11:05.583Z",
   "source": "github"
 }
