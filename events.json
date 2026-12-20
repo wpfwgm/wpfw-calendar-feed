@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-20T17:47:42-05:00",
+  "generated": "2026-12-20T17:54:14-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 7,
+  "count": 8,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -175,6 +175,41 @@
       "slug": "community-food-distribution"
     },
     {
+      "id": "wpfw-20261220-D3C1",
+      "title": "Holiday Community Meal",
+      "organization": "The Point DMV",
+      "short_description": "On Friday December 25th at 12 pm The Point DMV and Dr. O Jermaine Bogo and Lady Ebony Mcmorris Bego will host a community meal of fellowship love and Christmas Cheer!",
+      "full_description": "",
+      "start_datetime": "2026-12-25T12:00:00-05:00",
+      "end_datetime": "2026-12-25T15:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Denny’s",
+      "street_address": "4445 benning road NE",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "https://docs.google.com/forms/d/e/1FAIpQLSdjtzGS8nQQg5qrWxyHRYsYY6zLSkXwO8czDyWzgsz3qnZSnw/viewform",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "https://linktr.ee/thepointdmv",
+      "category": "Food Justice",
+      "tags": [
+        "Food Justice"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261220-D3C1",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "holiday-community-meal"
+    },
+    {
       "id": "wpfw-20261102-F24B",
       "title": "WPFW Birthday Jubliee",
       "organization": "WPFW 89.3 FM",
@@ -284,6 +319,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-20T22:47:43.175Z",
+  "published_at": "2026-12-20T22:54:15.528Z",
   "source": "github"
 }
