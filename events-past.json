@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-19T03:11:00-05:00",
+  "generated": "2026-12-19T23:10:47-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,43 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 51,
+  "count": 52,
   "events": [
+    {
+      "id": "wpfw-20261214-2E78",
+      "title": "Public Political Education Session \"Imperialism: Power, Exploitation, and Resistance\"",
+      "organization": "Plymouth Congregational Church",
+      "short_description": "On Saturday December 19 from 2-5pm Plymouth Congregational church will be having a public political education session called Imperialism: Power, Exploitation, and Resistance where community members will explore a historical overview, the legacy of imperialism in global injustice, Western Christianity's role, and today's Christian calls for liberation.",
+      "full_description": "",
+      "start_datetime": "2026-12-19T14:00:00-05:00",
+      "end_datetime": "2026-12-19T17:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Plymouth Congregational Church of Christ",
+      "street_address": "5301 North Capitol St. NE",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "https://www.plymouth-ucc.org/",
+      "category": "Youth & Education",
+      "tags": [
+        "Youth & Education"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261214-2E78",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "public-political-education-session-imperialism-power-exploitation-and"
+    },
     {
       "id": "wpfw-20261214-9678",
       "title": "The Legacy of Dr. El Senzengakulu Zulu: From the Cotton Fields to Civil Rights",
@@ -1936,6 +1971,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-19T08:11:05.583Z",
+  "published_at": "2026-12-20T04:10:48.486Z",
   "source": "github"
 }
