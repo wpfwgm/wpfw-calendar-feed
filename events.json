@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-20T18:00:36-05:00",
+  "generated": "2026-12-20T18:03:57-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 9,
+  "count": 10,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -245,6 +245,41 @@
       "slug": "black-chakra"
     },
     {
+      "id": "wpfw-20261220-2B82",
+      "title": "Kwanzaa Candle-lighting Celebration & Program",
+      "organization": "The Ausar Auset Society",
+      "short_description": "Sunday Dec 27th, from 6-9 pm the Ausar Auset Society hosts a Kwanzaa Candle-lighting Celebration & Program. Kujichagulia theme: The tradition is strengthened through Kujichagulia, hard work, and patience. This event will feature a fashion show by MooreWrap, Innerattainment, children's presentations, and traditional Kwanzaa songs.",
+      "full_description": "",
+      "start_datetime": "2026-12-27T18:00:00-05:00",
+      "end_datetime": "2026-12-27T21:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Galbraith AM Zion Church",
+      "street_address": "1114 6th St, NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Arts & Culture",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "202.630.2507",
+      "series_id": "wpfw-20261220-2B82",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "kwanzaa-candle-lighting-celebration-and-program"
+    },
+    {
       "id": "wpfw-20261102-F24B",
       "title": "WPFW Birthday Jubliee",
       "organization": "WPFW 89.3 FM",
@@ -354,6 +389,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-20T23:00:36.813Z",
+  "published_at": "2026-12-20T23:03:58.445Z",
   "source": "github"
 }
