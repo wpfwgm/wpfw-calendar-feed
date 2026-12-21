@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-20T18:03:57-05:00",
+  "generated": "2026-12-21T01:42:51-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 10,
+  "count": 9,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -103,41 +103,6 @@
       "attendance_label": "in person",
       "is_repeat": false,
       "slug": "diagnosing-healthcare-screening"
-    },
-    {
-      "id": "wpfw-20261206-BBFC",
-      "title": "Recorder: The Marion Stokes Project",
-      "organization": "Penn State Librararies’ Community Archives Project",
-      "short_description": "For 30+ years, Marion Stokes secretly recorded television 24 hours a day. For Marion, taping was a form of activism to seek the truth and she believed that a comprehensive archive of media would be invaluable. RSVP at https://bit.ly/rsvp-recorder-dc",
-      "full_description": "Who gets to record history? Who gets to define what is history? Who gets to keep and preserve it?  Join the Penn State Libraries’ Community Archives Pilot Project to consider these questions with a free screening of “Recorder: The Marion Stokes Project.” For more than 30 years, starting with the Iranian Hostage Crisis in 1979 and ending with the Sandy Hook school massacre late in 2012, Marion Stokes secretly recorded American television 24 hours a day for 30 years from 1975 until her death in 2012. For Marion, taping was a form of activism to seek the truth and she believed that a comprehensive archive of the media would one day be invaluable. The Philadelphia woman captured the revolutions, wars, triumphs, and catastrophes that illuminate who we are and how TV has shaped the world in which we live today. Her visionary project nearly tore her family apart, but now her 70,000 VHS tapes are being digitized for future generations.  Lite bites provided.   RSVP at https://bit.ly/rsvp-recorder-dc",
-      "start_datetime": "2026-12-20T17:00:00-05:00",
-      "end_datetime": "2026-12-20T19:30:00-05:00",
-      "all_day": false,
-      "venue_name": "Busboys and Poets, 14th & V Sts.",
-      "street_address": "2021 14th St, NW,",
-      "city": "Washington",
-      "state": "DC",
-      "zip": "",
-      "online_url": "",
-      "cost_type": "free",
-      "cost_amount": "",
-      "ticket_url": "https://bit.ly/rsvp-recorder-dc",
-      "category": "Arts & Culture",
-      "tags": [
-        "Arts & Culture"
-      ],
-      "dcf_grantee": false,
-      "station_event": false,
-      "image_url": "https://drive.google.com/file/d/1sMmYMqyjZPkLSD3znCiRQT_aNCJnEFh7/view?usp=drivesdk",
-      "accessibility_notes": "",
-      "access_features": [],
-      "attendance_mode": "in_person",
-      "public_contact": "communityarchives@psu.edu",
-      "series_id": "wpfw-20261206-BBFC",
-      "date_tbc": false,
-      "attendance_label": "in person",
-      "is_repeat": false,
-      "slug": "recorder-the-marion-stokes-project"
     },
     {
       "id": "wpfw-20261220-6DC9",
@@ -389,6 +354,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-20T23:03:58.445Z",
+  "published_at": "2026-12-21T06:42:52.193Z",
   "source": "github"
 }
