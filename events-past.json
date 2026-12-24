@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-21T01:42:55-05:00",
+  "generated": "2026-12-24T00:10:49-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,43 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 53,
+  "count": 54,
   "events": [
+    {
+      "id": "wpfw-20261220-6DC9",
+      "title": "Community Food Distribution",
+      "organization": "Beyond Bounds",
+      "short_description": "Wednesday December 23rd from 3 to 6 pm Beyond Bounds hosts a free community food distribution located at Jovetee Conzults LLC at 14440 Cherry Lane Ct. Suite 102 Laurel MD. Items will be available while supplies last. More information is at 443-345- 8151.",
+      "full_description": "",
+      "start_datetime": "2026-12-23T15:00:00-05:00",
+      "end_datetime": "2026-12-23T18:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Jovetee Conzults LLC",
+      "street_address": "14440 Cherry Lane Ct. Suite 102",
+      "city": "Laurel",
+      "state": "MD",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Food Justice",
+      "tags": [
+        "Food Justice"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "443-345- 8151.",
+      "series_id": "wpfw-20261220-6DC9",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "community-food-distribution"
+    },
     {
       "id": "wpfw-20261206-BBFC",
       "title": "Recorder: The Marion Stokes Project",
@@ -2006,6 +2041,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-21T06:42:55.759Z",
+  "published_at": "2026-12-24T05:10:49.835Z",
   "source": "github"
 }
