@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-25T21:10:44-05:00",
+  "generated": "2026-12-27T03:10:46-05:00",
   "past": true,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,8 +29,43 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 55,
+  "count": 56,
   "events": [
+    {
+      "id": "wpfw-20261220-E108",
+      "title": "Black Chakra",
+      "organization": "The Point DMV",
+      "short_description": "Saturday December 26th from 7:00 PM to 9:00 PM Black Chakra hosts their year end Kwanza Slam at Busboys and Poets Anacostia. The 4th Saturday Slam brings a night of competitive performance poetry. Amateurs and professionals go head to head over two rounds of raw emotion and storytelling, with the audience helping to choose the winner.",
+      "full_description": "",
+      "start_datetime": "2026-12-26T19:00:00-05:00",
+      "end_datetime": "2026-12-26T21:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Busboys and Poets Anacostia",
+      "street_address": "2004 Martin Luther King Jr Ave SE",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "ticketed",
+      "cost_amount": "7.56",
+      "ticket_url": "",
+      "category": "Arts & Culture",
+      "tags": [
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261220-E108",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "black-chakra"
+    },
     {
       "id": "wpfw-20261220-D3C1",
       "title": "Holiday Community Meal",
@@ -2076,6 +2111,6 @@
       "slug": "community-organizing-fellowship"
     }
   ],
-  "published_at": "2026-12-26T02:10:44.965Z",
+  "published_at": "2026-12-27T08:10:46.778Z",
   "source": "github"
 }
