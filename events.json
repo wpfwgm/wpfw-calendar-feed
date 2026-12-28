@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-28T03:10:43-05:00",
+  "generated": "2026-12-28T17:57:55-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 5,
+  "count": 6,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -103,6 +103,42 @@
       "attendance_label": "in person",
       "is_repeat": false,
       "slug": "diagnosing-healthcare-screening"
+    },
+    {
+      "id": "wpfw-20261228-33A4",
+      "title": "UJIMA \"Building a Working Collective Movement for Community Healing\"",
+      "organization": "AWHA and ADS Collective Chapters",
+      "short_description": "On Monday December 28 from 6-9pm AWHA and ADS Collective Chapters will be presenting Ujima \"Building a Working Collective Movement for Community Healing\" with presentations by Dr. Kokayi Patterson, Jalil Mutaqueen, Mama Ayo Handy, Baba Senghor, and others. There will also be video presentations, Innerattainment, and healing services.",
+      "full_description": "",
+      "start_datetime": "2026-12-28T18:00:00-05:00",
+      "end_datetime": "2026-12-28T21:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Youth Services Center",
+      "street_address": "100 Mt. Olivert Rd, NE",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Health & Healing",
+      "tags": [
+        "Health & Healing",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "240-392-9996",
+      "series_id": "wpfw-20261228-33A4",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "ujima-building-a-working-collective-movement-for-community-healing"
     },
     {
       "id": "wpfw-20261102-F24B",
@@ -214,6 +250,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-28T08:10:43.400Z",
+  "published_at": "2026-12-28T22:57:55.266Z",
   "source": "github"
 }
