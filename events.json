@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-28T18:06:05-05:00",
+  "generated": "2026-12-28T18:12:14-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 7,
+  "count": 8,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -177,6 +177,42 @@
       "slug": "documentary-screening-the-forgotten-occupation"
     },
     {
+      "id": "wpfw-20261228-D084",
+      "title": "68th Anniversary of the Triumph of the Cuban Revolution !",
+      "organization": "Sankofa Video Books & Cafe",
+      "short_description": "On Saturday January 2 from 5-7pm Sankofa Video Books & Cafe will be to honoring 68th anniversary of the triumph of the Cuban Revolution. Participants can hear eyewitness reports from Cuba and learn why they demand no war on Cuba.",
+      "full_description": "",
+      "start_datetime": "2027-01-02T17:00:00-05:00",
+      "end_datetime": "2027-01-02T19:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Sankofa Video Books & Cafe",
+      "street_address": "2714 Georgia Ave, NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "https://www.sankofa.com/events/dmv-action-for-cuba-committee-report-on-cuba",
+      "cost_type": "donation",
+      "cost_amount": "Baby Formula, Water Tablets",
+      "ticket_url": "",
+      "category": "Youth & Education",
+      "tags": [
+        "Youth & Education",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261228-D084",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "68th-anniversary-of-the-triumph-of-the-cuban-revolution"
+    },
+    {
       "id": "wpfw-20261102-F24B",
       "title": "WPFW Birthday Jubliee",
       "organization": "WPFW 89.3 FM",
@@ -286,6 +322,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-28T23:06:05.889Z",
+  "published_at": "2026-12-28T23:12:14.459Z",
   "source": "github"
 }
