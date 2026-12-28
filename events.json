@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-28T18:12:14-05:00",
+  "generated": "2026-12-28T18:16:24-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 8,
+  "count": 9,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -213,6 +213,43 @@
       "slug": "68th-anniversary-of-the-triumph-of-the-cuban-revolution"
     },
     {
+      "id": "wpfw-20261228-7678",
+      "title": "\"Welcome to DC: A People's Concert\"",
+      "organization": "Local DC Organizers & National Partners",
+      "short_description": "On Sunday January 3 from 2-4pm local DC organizers and national partners will be having \"Welcome to DC: A People's Concert\" to mark the start of a new era in Congress as well as a new mayor and new DC Council.",
+      "full_description": "",
+      "start_datetime": "2027-01-03T14:00:00-05:00",
+      "end_datetime": "2027-01-03T16:00:00-05:00",
+      "all_day": false,
+      "venue_name": "",
+      "street_address": "3rd st. & Pennsylvania Ave. NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "https://www.dcwelcome.org/",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Youth & Education",
+      "tags": [
+        "Youth & Education",
+        "Voting Rights",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261228-7678",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "welcome-to-dc-a-peoples-concert"
+    },
+    {
       "id": "wpfw-20261102-F24B",
       "title": "WPFW Birthday Jubliee",
       "organization": "WPFW 89.3 FM",
@@ -322,6 +359,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-28T23:12:14.459Z",
+  "published_at": "2026-12-28T23:16:24.589Z",
   "source": "github"
 }
