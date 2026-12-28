@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-28T17:57:55-05:00",
+  "generated": "2026-12-28T18:06:05-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 6,
+  "count": 7,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -141,6 +141,42 @@
       "slug": "ujima-building-a-working-collective-movement-for-community-healing"
     },
     {
+      "id": "wpfw-20261228-93B2",
+      "title": "Documentary Screening :  \"The Forgotten Occupation\"",
+      "organization": "the Metro DC Democratic Socialists of America in collaboration with the Washington City Church of the Brethren",
+      "short_description": "On Saturday January 2 from 4-6pm the Metro DC Democratic Socialists of America in collaboration with the Washington City Church of the Brethren will be having a screening of the documentary \"The Forgotten Occupation\", a personal examination of the US occupation of Haiti, 1915-1934 followed by a Q&A with the director.",
+      "full_description": "",
+      "start_datetime": "2027-01-02T16:00:00-05:00",
+      "end_datetime": "2027-01-02T18:00:00-05:00",
+      "all_day": false,
+      "venue_name": "Washington City Church of the Brethren",
+      "street_address": "337 North Carolina Ave SE",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "https://mailchi.mp/washingtoncitycob/2026advent4-16545114",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Racial Justice",
+      "tags": [
+        "Racial Justice",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "",
+      "series_id": "wpfw-20261228-93B2",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "documentary-screening-the-forgotten-occupation"
+    },
+    {
       "id": "wpfw-20261102-F24B",
       "title": "WPFW Birthday Jubliee",
       "organization": "WPFW 89.3 FM",
@@ -250,6 +286,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-28T22:57:55.266Z",
+  "published_at": "2026-12-28T23:06:05.889Z",
   "source": "github"
 }
