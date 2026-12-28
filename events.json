@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated": "2026-12-28T18:16:24-05:00",
+  "generated": "2026-12-28T18:27:11-05:00",
   "past": false,
   "cached": false,
   "disclaimer": "The Social Justice Calendar is a partnership between WPFW 89.3 FM and the Diverse City Fund. Listings are submitted by the community and provided as a public service. A listing is not an endorsement by WPFW 89.3 FM, Pacifica Foundation Radio, or the Diverse City Fund. Listing is free and cannot be purchased.",
@@ -29,7 +29,7 @@
   ],
   "dcf_label": "Diverse City Fund grantee",
   "station_label": "WPFW station events",
-  "count": 9,
+  "count": 10,
   "events": [
     {
       "id": "wpfw-20261219-C87F",
@@ -139,6 +139,42 @@
       "attendance_label": "in person",
       "is_repeat": false,
       "slug": "ujima-building-a-working-collective-movement-for-community-healing"
+    },
+    {
+      "id": "wpfw-20261228-5EC9",
+      "title": "Nia Night",
+      "organization": "The Official UNIA-ACL Woodson Banneker Jackson-Bey Division",
+      "short_description": "On Wednesday December 30 from 5-10pm The Official UNIA-ACL Woodson Banneker Jackson-Bey Division will be having their annual Nia Night.",
+      "full_description": "The Official UNIA-ACL Woodson Banneker Jackson-Bey Division will be having their annual Nig night that will feature libation to the Ancestors, a candle lighting ceremony, children craft activities, live performances by African drummers and dancers, Solois\"Foluke\", Raheem Rasta and Sister BJ's musical poetry, and an African Centered Fashion show.",
+      "start_datetime": "2026-12-30T17:00:00-05:00",
+      "end_datetime": "2026-12-30T22:00:00-05:00",
+      "all_day": false,
+      "venue_name": "The Thurgood Marshall Center",
+      "street_address": "1816 12th St. NW",
+      "city": "Washington",
+      "state": "DC",
+      "zip": "",
+      "online_url": "",
+      "cost_type": "free",
+      "cost_amount": "",
+      "ticket_url": "",
+      "category": "Youth & Education",
+      "tags": [
+        "Youth & Education",
+        "Arts & Culture"
+      ],
+      "dcf_grantee": false,
+      "station_event": false,
+      "image_url": "",
+      "accessibility_notes": "",
+      "access_features": [],
+      "attendance_mode": "in_person",
+      "public_contact": "202-529-3635 or  202-787-0251",
+      "series_id": "wpfw-20261228-5EC9",
+      "date_tbc": false,
+      "attendance_label": "in person",
+      "is_repeat": false,
+      "slug": "nia-night"
     },
     {
       "id": "wpfw-20261228-93B2",
@@ -359,6 +395,6 @@
       "slug": "wpfw-50th-anniversary-gala-efbf"
     }
   ],
-  "published_at": "2026-12-28T23:16:24.589Z",
+  "published_at": "2026-12-28T23:27:11.366Z",
   "source": "github"
 }
